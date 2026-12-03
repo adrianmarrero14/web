@@ -65,12 +65,12 @@ export const stack = [
 
 export const ui = {
   en: {
-    'meta.title': 'Adrián Marrero · AI Engineer & Software Engineer',
+    'meta.title': 'Adrián Marrero · Software Engineer',
     'meta.description':
-      'AI engineer and software engineer in Madrid. Backends that hold, AI that earns its place. Founder of Caiman Games.',
+      'Software engineer in Madrid. Backends that hold, AI that earns its place. Founder of Caiman Games.',
     'nav.home': 'Adrián Marrero, home',
     'nav.language': 'Language',
-    'hero.role': 'AI Engineer & Software Engineer',
+    'hero.role': 'Software Engineer',
     'hero.lead':
       'Backends that hold. AI that earns its place. Six years designing APIs, microservices and the architecture behind them; now wiring LLMs into them, with the same rigor.',
     'hero.portrait': 'Black and white portrait of Adrián Marrero',
@@ -94,12 +94,12 @@ export const ui = {
     '404.back': 'Back to home',
   },
   es: {
-    'meta.title': 'Adrián Marrero · Ingeniero de IA y de Software',
+    'meta.title': 'Adrián Marrero · Ingeniero de Software',
     'meta.description':
-      'Ingeniero de IA y de software en Madrid. Backends que aguantan, IA que se gana su sitio. Fundador de Caiman Games.',
+      'Ingeniero de software en Madrid. Backends que aguantan, IA que se gana su sitio. Fundador de Caiman Games.',
     'nav.home': 'Adrián Marrero, inicio',
     'nav.language': 'Idioma',
-    'hero.role': 'Ingeniero de IA y de Software',
+    'hero.role': 'Ingeniero de Software',
     'hero.lead':
       'Backends que aguantan. IA que se gana su sitio. Seis años diseñando APIs, microservicios y la arquitectura que los sostiene; ahora integro LLMs en ellos, con el mismo rigor.',
     'hero.portrait': 'Retrato en blanco y negro de Adrián Marrero',
