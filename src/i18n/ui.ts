@@ -27,7 +27,7 @@ export const projects = [
   },
   {
     name: 'Linotipo',
-    href: 'https://github.com/adrianmarrero14/linotipo',
+    href: 'https://linotipo.adrianmarrero.com',
     body: {
       en: 'A daily newspaper written by an AI agent. One edition a day, every source cited, zero slop.',
       es: 'Un periódico diario escrito por un agente de IA. Una edición al día, todas las fuentes citadas, cero relleno.',
@@ -36,7 +36,7 @@ export const projects = [
   },
   {
     name: 'Wabu',
-    href: 'https://github.com/adrianmarrero14/wabu',
+    href: 'https://wabu.adrianmarrero.com',
     body: {
       en: 'Personal finance, made simple.',
       es: 'Finanzas personales, sin complicaciones.',
@@ -45,7 +45,7 @@ export const projects = [
   },
   {
     name: 'Waypoint',
-    href: 'https://github.com/adrianmarrero14/waypoint',
+    href: 'https://waypoint.adrianmarrero.com',
     body: {
       en: 'The ultimate productivity app. Journal, tasks and habits. One monorepo for iOS, Android, web and API.',
       es: 'La app de productividad definitiva. Diario, tareas y hábitos. Un monorepo para iOS, Android, web y API.',
